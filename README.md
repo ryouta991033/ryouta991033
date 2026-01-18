@@ -1,16 +1,13 @@
-## Hi there 👋
+## 🔬 Featured Project
 
-<!--
-**ryouta991033/ryouta991033** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### OrthoFinder Orthogroup Summary Tool
+A lightweight R tool to summarize OrthoFinder orthogroup outputs into concise,
+analysis-ready numerical tables.
 
-Here are some ideas to get you started:
+- Focuses on clean numerical aggregation (no plots, no statistics)
+- Uses base R only
+- Designed for comparative genomics and evolutionary analysis pipelines
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔗 https://github.com/USERNAME/orthofinder-orthogroup-summary
+
+
